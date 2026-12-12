@@ -34,3 +34,11 @@ print(e) #o
 print(f) #n
 
 #Accessing charactes in string by index
+language = 'Python'
+first_letter = language[0]
+print(first_letter)
+second_letter = language[1]
+print(second_letter)
+last_index = len(language) - 1
+last_letter = language[last_index]
+print(last_letter)
